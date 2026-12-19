@@ -59,7 +59,7 @@ Teste de múltiplas combinações de usuários e senhas contra o daemon `vsftpd`
   ```
 * **Parâmetros:** `-h` (IP alvo), `-U` (lista de usuários), `-P` (lista de senhas), `-M` (módulo FTP), `-t` (threads simultâneas).
 * **Validação:** Credencial válida encontrada (`msfadmin:msfadmin`). Acesso confirmado via cliente `ftp 192.168.56.102`.
-* **Evidência:** *(Insira aqui o print do terminal mostrando o sucesso do Medusa e o login FTP)*
+
 
 ---
 
@@ -72,7 +72,7 @@ Ataque automatizado contra a página de login da aplicação *Damn Vulnerable We
   medusa -h 192.168.56.102 -U usuarios.txt -P senhas.txt -M http -m DIR:/dvwa/login.php -m FORM:"username=^USER^&password=^PASS^&Login=Login" -m DENY-SIGNAL:"Login failed" -m COOKIE:"PHPSESSID=<SEU_ID_DE_SESSAO>; security=low"
   ```
 * **Validação:** Credencial descoberta (`admin:password`). Acesso ao painel administrativo do DVWA validado via navegador.
-* **Evidência:** *(Insira aqui o print do terminal e da tela logada no DVWA)*
+
 
 ---
 
@@ -85,7 +85,7 @@ Diferente da força bruta tradicional, o *Password Spraying* testa **uma única 
   ```
 * **Parâmetros:** `-p` (senha única testada em spray), `-M smbnt` (módulo de autenticação SMB).
 * **Validação:** Identificação rápida de contas utilizando senhas padrão sem gerar picos de falha em um único usuário.
-* **Evidência:** *(Insira aqui o print do resultado no terminal)*
+
 
 ---
 
